@@ -1,0 +1,56 @@
+{
+  "stations": [
+    {"id": "ALWD", "code": "ALWD", "name": "Alwaye", "isActive": true},
+    {"id": "COKD", "code": "COKD", "name": "Kakkanad", "isActive": true},
+    {"id": "KTUI", "code": "KTUI", "name": "Pattimattom", "isActive": true},
+    {"id": "TRVM", "code": "TRVM", "name": "Kozhenchery", "isActive": true},
+    {"id": "TRVY", "code": "TRVY", "name": "Ranni", "isActive": true},
+    {"id": "TVCY", "code": "TVCY", "name": "Thiruvanathapuram", "isActive": true}
+  ],
+  "expense_categories": [
+    {"id": "petty_cash", "name": "Petty Cash", "isActive": true, "fields": [
+      {"key": "date", "label": "Date", "type": "date", "required": true},
+      {"key": "voucherNo", "label": "Voucher No", "type": "number", "required": true},
+      {"key": "category", "label": "Category", "type": "text", "required": true},
+      {"key": "description", "label": "Description", "type": "text", "required": false},
+      {"key": "paidTo", "label": "Paid To", "type": "text", "required": false},
+      {"key": "amount", "label": "Amount", "type": "number", "required": true},
+      {"key": "mode", "label": "Mode", "type": "dropdown", "required": true, "options": ["Cash", "Bank", "UPI", "Card"]},
+      {"key": "approvedBy", "label": "Approved By", "type": "text", "required": false},
+      {"key": "remarks", "label": "Remarks", "type": "text", "required": false}
+    ]},
+    {"id": "vehicle_run_data", "name": "Vehicle Run Data", "isActive": true, "fields": [
+      {"key": "date", "label": "Date", "type": "date", "required": true},
+      {"key": "vehicleNo", "label": "Vehicle No", "type": "text", "required": true},
+      {"key": "driverRider", "label": "Driver/Rider", "type": "text", "required": true},
+      {"key": "startKm", "label": "Start KM", "type": "number", "required": true},
+      {"key": "endKm", "label": "End KM", "type": "number", "required": true},
+      {"key": "totalKm", "label": "Total KM", "type": "number", "required": false},
+      {"key": "fuelCost", "label": "Fuel Cost", "type": "number", "required": false},
+      {"key": "maintenance", "label": "Maintenance", "type": "number", "required": false},
+      {"key": "tollParking", "label": "Toll/Parking", "type": "number", "required": false},
+      {"key": "driverCost", "label": "Driver Cost", "type": "number", "required": false},
+      {"key": "remarks", "label": "Remarks", "type": "text", "required": false}
+    ]},
+    {"id": "delivery_associate_run", "name": "Delivery Associate Run", "isActive": true, "fields": [
+      {"key": "date", "label": "Date", "type": "date", "required": true},
+      {"key": "associateName", "label": "Associate Name", "type": "text", "required": true},
+      {"key": "associateId", "label": "Associate ID", "type": "text", "required": true},
+      {"key": "areaRoute", "label": "Area/Route", "type": "text", "required": false},
+      {"key": "trips", "label": "Trips", "type": "number", "required": false},
+      {"key": "shipmentsDelivered", "label": "Shipments Delivered", "type": "number", "required": false},
+      {"key": "shipmentsPickedUp", "label": "Shipments Picked Up", "type": "number", "required": false},
+      {"key": "mfnDelivered", "label": "MFN Delivered", "type": "number", "required": false},
+      {"key": "mfnPickedUp", "label": "MFN Picked Up", "type": "number", "required": false},
+      {"key": "remarks", "label": "Remarks", "type": "text", "required": false}
+    ]},
+    {"id": "utr_staff_data", "name": "UTR Staff Data", "isActive": true, "fields": [
+      {"key": "date", "label": "Date", "type": "date", "required": true},
+      {"key": "employeeName", "label": "Employee Name", "type": "text", "required": true},
+      {"key": "employeeId", "label": "Employee ID", "type": "text", "required": true},
+      {"key": "department", "label": "Department", "type": "dropdown", "required": true, "options": ["Sorting", "Team Lead", "Team Member", "Supervisor"]},
+      {"key": "status", "label": "Status", "type": "dropdown", "required": true, "options": ["Present", "Absent"]},
+      {"key": "remarks", "label": "Remarks", "type": "text", "required": false}
+    ]}
+  ]
+}

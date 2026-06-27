@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function userDoc() { return get(/databases/$(database)/documents/users/$(request.auth.uid)); }
+    function isAdmin() { return signedIn() && userDoc().data.role == 'admin' && userDoc().data.isActive == true; }
+    function isStationUser() { return signedIn() && userDoc().data.role == 'station' && userDoc().data.isActive == true; }
+    function myStation() { return userDoc().data.stationId; }
+
+    match /users/{uid} {
+      allow read: if isAdmin() || (signedIn() && request.auth.uid == uid);
+      allow write: if isAdmin();
+    }
+
+    match /stations/{stationId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /expense_categories/{categoryId} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /expenses/{expenseId} {
+      allow read: if isAdmin() || (isStationUser() && resource.data.stationId == myStation());
+      allow create: if isAdmin() || (
+        isStationUser()
+        && request.resource.data.stationId == myStation()
+        && request.resource.data.createdBy == request.auth.uid
+      );
+      allow update, delete: if isAdmin();
+    }
+
+    match /station_requests/{id} {
+      allow create: if signedIn();
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /category_requests/{id} {
+      allow create: if signedIn();
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /notifications/{id} {
+      allow read, write: if isAdmin();
+    }
+  }
+}
