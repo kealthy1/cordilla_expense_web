@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "cordrila",
+          "appId": "1:861858508386:android:630d3b6efefa2e76692b3b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "cordrila",
+          "configurations": {
+            "android": "1:861858508386:android:630d3b6efefa2e76692b3b",
+            "ios": "1:861858508386:ios:698d16a32778ae31692b3b",
+            "macos": "1:861858508386:ios:698d16a32778ae31692b3b",
+            "web": "1:861858508386:web:22dd1fc78ba3466b692b3b",
+            "windows": "1:861858508386:web:e349e07ce090452b692b3b"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

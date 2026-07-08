@@ -1,15 +1,30 @@
-class Station {
+class StationModel {
   final String id;
-  final String code;
-  final String name;
+  final String stationCode;
+  final String stationName;
   final bool isActive;
 
-  Station({required this.id, required this.code, required this.name, required this.isActive});
+  StationModel({
+    required this.id,
+    required this.stationCode,
+    required this.stationName,
+    required this.isActive,
+  });
 
-  factory Station.fromMap(String id, Map<String, dynamic> data) => Station(
-        id: id,
-        code: data['code'] ?? id,
-        name: data['name'] ?? '',
-        isActive: data['isActive'] ?? true,
-      );
+  factory StationModel.fromMap(String id, Map<String, dynamic> data) {
+    return StationModel(
+      id: id,
+      stationCode: data['stationCode'] ?? id,
+      stationName: data['stationName'] ?? '',
+      isActive: data['isActive'] ?? true,
+    );
+  }
+
+  Map<String, dynamic> toMap() {
+    return {
+      'stationCode': stationCode,
+      'stationName': stationName,
+      'isActive': isActive,
+    };
+  }
 }

@@ -1,0 +1,379 @@
+{
+  "project_info": {
+    "project_number": "861858508386",
+    "firebase_url": "https://cordrila-default-rtdb.firebaseio.com",
+    "project_id": "cordrila",
+    "storage_bucket": "cordrila.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:12eaa2ff301ccdd8692b3b",
+        "android_client_info": {
+          "package_name": "com.cordrila"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:23816166f5106abd692b3b",
+        "android_client_info": {
+          "package_name": "com.cordrila__.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:8a0a42567754d6f6692b3b",
+        "android_client_info": {
+          "package_name": "com.cordrila_apps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:94c2d0dbb7199ec9692b3b",
+        "android_client_info": {
+          "package_name": "com.cordrila_systems"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:7fa03c59d7c7ea42692b3b",
+        "android_client_info": {
+          "package_name": "com.example.cordrila_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:479aa2621ae3a5d7692b3b",
+        "android_client_info": {
+          "package_name": "com.example.cordrila_exe"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:91ff45b105819458692b3b",
+        "android_client_info": {
+          "package_name": "com.example.cordrila_sysytems"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:630d3b6efefa2e76692b3b",
+        "android_client_info": {
+          "package_name": "com.example.kordilla_expense_web"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:84fe8e59ae645d57692b3b",
+        "android_client_info": {
+          "package_name": "com.new_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861858508386:android:96bf051199bec920692b3b",
+        "android_client_info": {
+          "package_name": "cordrila.exe"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861858508386-7qiep7r4ht1h4cnuj6lviffbubpjpe5e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "cordrila.exe",
+            "certificate_hash": "b63482b884df5a14bdde66bfda875523d7a3e768"
+          }
+        },
+        {
+          "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4tJRzflin1O6UMabgoXdhEzf4WhAkHCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861858508386-l5hk66q0gc7p616h9gl08kcmtha4hd83.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "861858508386-2l3mqr9j6177t88c3lvkamig7mjiglei.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cordrilaApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,10 +1,10 @@
 name: kordilla_expense_web
-description: Kordilla station-wise operations and cash tracker built with Flutter Web and Firebase.
-publish_to: 'none'
+description: CORDRILA station-wise operations and cash tracker built with Flutter Web and Firebase.
+publish_to: "none"
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.4.0 <4.0.0'
+  sdk: ">=3.4.0 <4.0.0"
 
 dependencies:
   flutter:
@@ -26,3 +26,5 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/images/

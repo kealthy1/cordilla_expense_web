@@ -1,33 +1,72 @@
-class ExpenseField {
+class ExpenseCategoryModel {
+  final String id;
+  final String categoryName;
+  final bool isActive;
+  final List<ExpenseFieldModel> fields;
+
+  ExpenseCategoryModel({
+    required this.id,
+    required this.categoryName,
+    required this.isActive,
+    required this.fields,
+  });
+
+  factory ExpenseCategoryModel.fromMap(String id, Map<String, dynamic> data) {
+    return ExpenseCategoryModel(
+      id: id,
+      categoryName: data['categoryName'] ?? '',
+      isActive: data['isActive'] ?? true,
+      fields: (data['fields'] as List<dynamic>? ?? [])
+          .map(
+            (field) => ExpenseFieldModel.fromMap(
+              Map<String, dynamic>.from(field),
+            ),
+          )
+          .toList(),
+    );
+  }
+
+  Map<String, dynamic> toMap() {
+    return {
+      'categoryName': categoryName,
+      'isActive': isActive,
+      'fields': fields.map((field) => field.toMap()).toList(),
+    };
+  }
+}
+
+class ExpenseFieldModel {
   final String key;
   final String label;
-  final String type; // text | number | date | dropdown
+  final String type;
   final bool required;
   final List<String> options;
 
-  ExpenseField({required this.key, required this.label, required this.type, required this.required, this.options = const []});
+  ExpenseFieldModel({
+    required this.key,
+    required this.label,
+    required this.type,
+    required this.required,
+    required this.options,
+  });
 
-  factory ExpenseField.fromMap(Map<String, dynamic> data) => ExpenseField(
-        key: data['key'] ?? '',
-        label: data['label'] ?? '',
-        type: data['type'] ?? 'text',
-        required: data['required'] ?? false,
-        options: List<String>.from(data['options'] ?? const []),
-      );
-}
+  factory ExpenseFieldModel.fromMap(Map<String, dynamic> data) {
+    return ExpenseFieldModel(
+      key: data['key'] ?? '',
+      label: data['label'] ?? '',
+      type: data['type'] ?? 'text',
+      required: data['required'] ?? false,
+      options: List<String>.from(data['options'] ?? []),
+    );
+  }
 
-class ExpenseCategory {
-  final String id;
-  final String name;
-  final bool isActive;
-  final List<ExpenseField> fields;
-
-  ExpenseCategory({required this.id, required this.name, required this.isActive, required this.fields});
-
-  factory ExpenseCategory.fromMap(String id, Map<String, dynamic> data) => ExpenseCategory(
-        id: id,
-        name: data['name'] ?? id,
-        isActive: data['isActive'] ?? true,
-        fields: (data['fields'] as List? ?? []).map((e) => ExpenseField.fromMap(Map<String, dynamic>.from(e))).toList(),
-      );
+  Map<String, dynamic> toMap() {
+    return {
+      'key': key,
+      'label': label,
+      'type': type,
+      'required': required,
+      'options': options,
+    };
+  }
 }

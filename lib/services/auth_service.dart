@@ -1,29 +1,62 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+
 import '../models/app_user.dart';
 
 class AuthService {
-  final _auth = FirebaseAuth.instance;
-  final _db = FirebaseFirestore.instance;
-
-  Stream<User?> get authState => _auth.authStateChanges();
-
-  Future<AppUser?> currentProfile() async {
-    final user = _auth.currentUser;
-    if (user == null) return null;
-    final doc = await _db.collection('users').doc(user.uid).get();
-    if (!doc.exists) return null;
-    return AppUser.fromMap(user.uid, doc.data()!);
-  }
+  final FirebaseAuth _auth = FirebaseAuth.instance;
+  final FirebaseFirestore _db = FirebaseFirestore.instance;
 
   Future<AppUser> signIn(String email, String password) async {
-    final cred = await _auth.signInWithEmailAndPassword(email: email.trim(), password: password);
-    final doc = await _db.collection('users').doc(cred.user!.uid).get();
-    if (!doc.exists) throw Exception('User profile not found in Firestore users collection.');
-    final profile = AppUser.fromMap(cred.user!.uid, doc.data()!);
-    if (!profile.isActive) throw Exception('This login is inactive. Contact admin.');
-    return profile;
+    final credential = await _auth.signInWithEmailAndPassword(
+      email: email.trim(),
+      password: password.trim(),
+    );
+
+    final firebaseUser = credential.user;
+
+    if (firebaseUser == null) {
+      throw Exception('Login failed.');
+    }
+
+    return getCurrentAppUser();
   }
 
-  Future<void> signOut() => _auth.signOut();
+  Future<AppUser> getCurrentAppUser() async {
+    final firebaseUser = _auth.currentUser;
+
+    if (firebaseUser == null) {
+      throw Exception('User not logged in.');
+    }
+
+    final doc = await _db
+        .collection('expense_tracker_users')
+        .doc(firebaseUser.uid)
+        .get();
+
+    if (!doc.exists) {
+      await signOut();
+      throw Exception('User profile not found.');
+    }
+
+    final user = AppUser.fromMap(
+      firebaseUser.uid,
+      doc.data()!,
+    );
+
+    if (!user.isActive) {
+      await signOut();
+      throw Exception('User is inactive.');
+    }
+
+    return user;
+  }
+
+  Future<void> signOut() async {
+    await _auth.signOut();
+  }
+
+  bool get isLoggedIn {
+    return _auth.currentUser != null;
+  }
 }
